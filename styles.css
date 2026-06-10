@@ -4,7 +4,7 @@
 
 .img2 {
   content: url("https://picsum.photos/seed/picsum/200/300");
-}
+} 
 
 .img3 {
   content: url("https://picsum.photos/200/300?grayscale");
@@ -15,7 +15,6 @@
 .img5 {
   content: url("https://picsum.photos/200/300.jpg");
 }
-
 img {
   margin: 10px;
   border: 5px solid #555;
@@ -34,7 +33,11 @@ img {
 p {
   text-align: center;
 }
-
+ 
 button {
   margin: 20px;
+}
+
+.hide {
+	display : none ;
 }
